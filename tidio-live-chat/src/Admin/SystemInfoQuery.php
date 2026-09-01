@@ -7,10 +7,10 @@ if (!defined('WPINC')) {
 }
 
 use DateTime;
-use DateTimeImmutable;
 use TidioLiveChat\Clock\Clock;
 use TidioLiveChat\Config;
 use TidioLiveChat\Logs\Logger;
+
 use function defined;
 use function function_exists;
 use function phpversion;
@@ -48,6 +48,7 @@ class SystemInfoQuery
         $this->appendString('WooCommerce version', defined('WC_VERSION') ? WC_VERSION : '--');
         $this->appendString('WooCommerce REST url', get_rest_url(null, 'wc/v3'));
         $this->appendString('Tidio plugin version', TIDIOCHAT_VERSION);
+        $this->appendString('Logger', $this->logger->logFileStatus());
         $this->appendBool('Curl', function_exists('curl_version'));
         $this->appendSectionEnd();
 
