@@ -30,7 +30,7 @@ private static $installed = array (
     'aliases' => 
     array (
     ),
-    'reference' => '7122b4d3ac6df9c31fb8a5f71c1fb9f44e6a5288',
+    'reference' => '2198a32e8ea6d7d333a4b1c023789782aa04dc85',
     'name' => '__root__',
   ),
   'versions' => 
@@ -42,7 +42,7 @@ private static $installed = array (
       'aliases' => 
       array (
       ),
-      'reference' => '7122b4d3ac6df9c31fb8a5f71c1fb9f44e6a5288',
+      'reference' => '2198a32e8ea6d7d333a4b1c023789782aa04dc85',
     ),
   ),
 );
